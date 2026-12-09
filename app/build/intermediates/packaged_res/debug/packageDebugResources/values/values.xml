@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="coral">#D93D3D</color>
+    <color name="ink">#F5F0E6</color>
+    <color name="ink_2">#E8E2D5</color>
+    <color name="marigold">#C97F00</color>
+    <color name="mint">#1E9C74</color>
+    <color name="muted">#6B6558</color>
+    <color name="on_accent">#F5F0E6</color>
+    <color name="paper">#1C1916</color>
+    <color name="violet">#7A4FCC</color>
+    <string name="app_name">Uni-Rides</string>
+    <string name="desc_new_ride_post">New ride post</string>
+    <string name="gcm_defaultSenderId" translatable="false">236524147317</string>
+    <string name="google_api_key" translatable="false">AIzaSyBTKQv8Ljck-_aFe3H9WvsLwKtAD7TSNBM</string>
+    <string name="google_app_id" translatable="false">1:236524147317:android:5cfe7301f57226f58b9e3c</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBTKQv8Ljck-_aFe3H9WvsLwKtAD7TSNBM</string>
+    <string name="google_storage_bucket" translatable="false">userdetails-f55e3.firebasestorage.app</string>
+    <string name="project_id" translatable="false">userdetails-f55e3</string>
+    <style name="Theme.CampusPool" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/marigold</item>
+        <item name="colorPrimaryDark">@color/ink</item>
+        <item name="colorAccent">@color/mint</item>
+        <item name="android:windowBackground">@color/ink</item>
+    </style>
+</resources>

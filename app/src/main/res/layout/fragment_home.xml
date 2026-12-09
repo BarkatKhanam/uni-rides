@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/ink">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="24dp" android:paddingTop="24dp" android:paddingRight="24dp"
+        android:paddingBottom="110dp"> <!-- extra bottom room so the floating + button never covers the last open-spot card -->
+
+        <TextView android:id="@+id/home_greeting" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="@color/paper" android:textSize="20sp" android:textStyle="bold" android:layout_marginBottom="6dp" />
+
+        <TextView android:id="@+id/home_active_status" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="@color/muted" android:textSize="13sp" android:layout_marginBottom="24dp" />
+
+        <Button android:id="@+id/btn_home_new_post" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="+ Post a new ride" android:backgroundTint="@color/marigold" android:textColor="@color/on_accent"
+            android:layout_marginBottom="12dp" />
+
+        <Button android:id="@+id/btn_home_demo_ride" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="▶ Simulate a ride (demo)" android:backgroundTint="@color/violet" android:textColor="@color/on_accent"
+            android:layout_marginBottom="28dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Open posts near you" android:textColor="@color/paper" android:textSize="16sp"
+            android:textStyle="bold" android:layout_marginBottom="4dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Tap Join to pool with them straight away."
+            android:textColor="@color/muted" android:textSize="11sp" android:layout_marginBottom="12dp" />
+
+        <LinearLayout android:id="@+id/open_posts_container" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <TextView android:id="@+id/open_posts_empty_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="No other open posts right now." android:textColor="@color/muted" android:textSize="12sp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>

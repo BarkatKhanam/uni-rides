@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/ink"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/group_riders_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/paper"
+        android:textSize="18sp"
+        android:textAlignment="center"
+        android:layout_marginBottom="32dp"
+        android:text="Forming your group..." />
+
+    <Button
+        android:id="@+id/btn_continue_to_booking"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Continue to Booking"
+        android:backgroundTint="@color/marigold"
+        android:textColor="@color/ink" />
+
+</LinearLayout>

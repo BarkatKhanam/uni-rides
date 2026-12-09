@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  CHANGE — the "+" post-ride button used to be anchored to the bottom nav inside a
+  CoordinatorLayout (with the fragment container anchored oddly too), so it sat on
+  the nav's edge, partly under it, and overlapped list content. Now: the screen is a
+  simple vertical stack — content area on top, bottom nav below — and the FAB floats
+  in the bottom-right corner of the CONTENT area, drawn above everything in it, so it
+  is always fully visible and never hidden by the nav or the open-spots list.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/ink">
+
+    <FrameLayout
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <FrameLayout android:id="@+id/rider_fragment_container"
+            android:layout_width="match_parent" android:layout_height="match_parent" />
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/fab_new_post"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end" android:layout_margin="20dp"
+            android:contentDescription="@string/desc_new_ride_post"
+            android:src="@android:drawable/ic_input_add"
+            app:backgroundTint="@color/marigold" app:tint="@color/on_accent"
+            app:elevation="10dp" app:pressedTranslationZ="14dp" />
+
+    </FrameLayout>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/rider_bottom_nav"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@color/ink_2"
+        app:itemIconTint="@color/marigold" app:itemTextColor="@color/paper"
+        app:menu="@menu/rider_bottom_nav" />
+
+</LinearLayout>

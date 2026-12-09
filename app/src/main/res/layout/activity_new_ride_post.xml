@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/ink">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="New ride post" android:textColor="@color/paper" android:textSize="20sp"
+            android:textStyle="bold" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Pickup — Mount Carmel College" android:textColor="@color/muted" android:textSize="11sp"
+            android:layout_marginBottom="6dp" />
+        <TextView android:id="@+id/pickup_label" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Gate 1 (Main Entrance)" android:textColor="@color/paper" android:textSize="15sp"
+            android:textStyle="bold" android:layout_marginBottom="10dp" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+            <!-- CHANGE — were plain Buttons with a fixed colour each (Gate 1 always highlighted,
+                 Gate 2 never), so the tap changed the label but not the look. Now selectable
+                 tiles using the SAME background as the Auto/Cab tiles: NewRidePostActivity
+                 calls setSelected() on them, which switches the highlight. -->
+            <TextView android:id="@+id/btn_preset_gate1" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Gate 1" android:gravity="center"
+                android:background="@drawable/bg_vehicle_option" android:padding="14dp"
+                android:textColor="@color/paper" android:textSize="14sp" android:textStyle="bold"
+                android:clickable="true" android:focusable="true" android:layout_marginEnd="8dp" />
+            <TextView android:id="@+id/btn_preset_gate2" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Gate 2" android:gravity="center"
+                android:background="@drawable/bg_vehicle_option" android:padding="14dp"
+                android:textColor="@color/paper" android:textSize="14sp" android:textStyle="bold"
+                android:clickable="true" android:focusable="true" />
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🔒 Locked to verified campus points — no free-text locations." android:textColor="@color/muted"
+            android:textSize="11sp" android:layout_marginBottom="20dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Drop-off" android:textColor="@color/muted" android:textSize="11sp"
+            android:layout_marginBottom="6dp" />
+        <TextView android:id="@+id/dropoff_label" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Not selected" android:textColor="@color/paper" android:textSize="15sp"
+            android:textStyle="bold" android:layout_marginBottom="10dp" />
+
+        <EditText android:id="@+id/dropoff_search" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Search for a destination…" android:textColorHint="@color/muted" android:textColor="@color/paper"
+            android:background="@color/ink_2" android:padding="12dp" android:inputType="text"
+            android:layout_marginBottom="2dp" />
+
+        <LinearLayout android:id="@+id/drop_suggestions_container" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:visibility="gone" android:layout_marginBottom="20dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Vehicle type" android:textColor="@color/muted" android:textSize="11sp" android:layout_marginBottom="6dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+            <LinearLayout android:id="@+id/option_vehicle_auto" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical" android:background="@drawable/bg_vehicle_option"
+                android:padding="12dp" android:layout_marginEnd="8dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🛺 Auto" android:textColor="@color/paper" android:textSize="14sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Up to 3 riders" android:textColor="@color/muted" android:textSize="11sp" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/option_vehicle_cab" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical" android:background="@drawable/bg_vehicle_option" android:padding="12dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🚕 Cab" android:textColor="@color/paper" android:textSize="14sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Up to 4 riders" android:textColor="@color/muted" android:textSize="11sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"
+            android:background="@color/ink_2" android:padding="12dp" android:layout_marginBottom="24dp" android:layout_marginTop="14dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:text="Group size cap" android:textColor="@color/paper" android:textSize="13sp" />
+            <TextView android:id="@+id/group_cap_value" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="3" android:textColor="@color/marigold" android:textSize="18sp" android:fontFamily="monospace" />
+        </LinearLayout>
+
+        <Button android:id="@+id/btn_post_ride" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Post ride" android:backgroundTint="@color/marigold" android:textColor="@color/ink" />
+
+    </LinearLayout>
+</ScrollView>

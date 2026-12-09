@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/ink" android:padding="24dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Enter the code" android:textColor="@color/paper" android:textSize="20sp"
+        android:textStyle="bold" android:layout_marginTop="24dp" android:layout_marginBottom="8dp" />
+
+    <TextView android:id="@+id/otp_sub_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textColor="@color/muted" android:textSize="13sp" android:layout_marginBottom="18dp" />
+
+    <EditText android:id="@+id/otp_input" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="6-digit code" android:textColorHint="@color/muted" android:textColor="@color/paper"
+        android:background="@color/ink_2" android:padding="14dp" android:inputType="number"
+        android:gravity="center" android:letterSpacing="0.3" />
+
+    <Button android:id="@+id/btn_verify_otp" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Verify &amp; continue" android:backgroundTint="@color/marigold" android:textColor="@color/ink"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>

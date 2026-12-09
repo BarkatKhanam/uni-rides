@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Reusable OTP badge — included at the top of every screen between
+  "driver accepted" and "trip started" (MatesConfirmActivity, MapActivity,
+  ProximityActivity) so EVERY rider in the group can check the shared code
+  at any point, not just glimpse it once on WaitingForDriverActivity before
+  it navigates away. <include layout="@layout/partial_otp_badge.xml" /> in
+  each of those screens; call bindOtpBadge(view, otp) from onCreate.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:background="@color/ink_2" android:padding="12dp" android:layout_marginBottom="14dp">
+
+    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+        android:text="Trip code — share with your driver" android:textColor="@color/muted" android:textSize="11sp" />
+
+    <TextView android:id="@+id/otp_badge_digits" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="••••" android:textColor="@color/marigold" android:textSize="18sp"
+        android:fontFamily="monospace" android:textStyle="bold" android:letterSpacing="0.2" />
+
+</LinearLayout>

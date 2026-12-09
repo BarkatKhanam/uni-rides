@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="coral">#FF5D5D</color>
+    <color name="ink">#12100E</color>
+    <color name="ink_2">#1C1916</color>
+    <color name="marigold">#FFB627</color>
+    <color name="mint">#6FE7C4</color>
+    <color name="muted">#8A8477</color>
+    <color name="paper">#F5F0E6</color>
+    <color name="violet">#B98CFF</color>
+</resources>

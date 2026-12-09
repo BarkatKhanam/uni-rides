@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/ink" android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Trip Completed!" android:textColor="@color/mint" android:textSize="24sp"
+        android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Here is your final fare split" android:textColor="@color/paper"
+        android:textSize="14sp" android:layout_marginBottom="32dp" />
+
+    <TextView android:id="@+id/fare_split_details" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="@color/paper" android:textSize="16sp" android:lineSpacingExtra="8dp"
+        android:layout_marginBottom="40dp" android:textAlignment="center" />
+
+    <Button android:id="@+id/btn_back_to_home" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Back to Home" android:backgroundTint="@color/marigold" android:textColor="@color/ink" />
+
+</LinearLayout>

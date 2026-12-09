@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <org.maplibre.android.maps.MapView
+        android:id="@+id/driver_trip_map_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom">
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@color/ink" android:padding="24dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Active trip" android:textColor="@color/paper" android:textSize="20sp"
+                android:textStyle="bold" android:layout_marginBottom="12dp" />
+
+            <TextView android:id="@+id/driver_trip_drop_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/mint" android:textSize="13sp" android:layout_marginBottom="16dp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Ask any rider for the 4-digit code and enter it to start" android:textColor="@color/muted"
+                android:textSize="12sp" android:layout_marginBottom="8dp" />
+
+            <EditText android:id="@+id/driver_otp_input" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="4-digit code" android:textColorHint="@color/muted" android:textColor="@color/paper"
+                android:background="@color/ink_2" android:padding="12dp" android:inputType="number" android:maxLength="4"
+                android:gravity="center" android:letterSpacing="0.3" android:layout_marginBottom="12dp" />
+
+            <Button android:id="@+id/btn_start_trip" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Start trip" android:backgroundTint="@color/marigold" android:textColor="@color/on_accent"
+                android:layout_marginBottom="24dp" />
+
+            <TextView android:id="@+id/driver_estimated_fare_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/marigold" android:textSize="14sp" android:textStyle="bold"
+                android:layout_marginBottom="20dp" />
+
+            <Button android:id="@+id/btn_end_trip" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="End trip &amp; close fare" android:backgroundTint="@color/ink_2" android:textColor="@color/paper" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</FrameLayout>

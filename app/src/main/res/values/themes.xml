@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CampusPool" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/marigold</item>
+        <item name="colorPrimaryDark">@color/ink</item>
+        <item name="colorAccent">@color/mint</item>
+        <item name="android:windowBackground">@color/ink</item>
+    </style>
+</resources>

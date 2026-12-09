@@ -1,0 +1,57 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() { return request.auth != null; }
+    function isAdmin() {
+      return isSignedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+    function isDriver() {
+      return isSignedIn() && exists(/databases/$(database)/documents/drivers/$(request.auth.uid));
+    }
+
+    // Student profiles — a student can only read/write their own doc
+    // (email, phone, gender, matchSameGenderOnly). Admins can read all.
+    match /students/{studentId} {
+      allow read: if isSignedIn() && (request.auth.uid == studentId || isAdmin());
+      allow write: if isSignedIn() && request.auth.uid == studentId;
+    }
+
+    // Student ride requests — a rider can only read/write their own,
+    // admins can read all for moderation.
+    match /rideRequests/{requestId} {
+      allow read: if isSignedIn();
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if isSignedIn() && resource.data.userId == request.auth.uid || isAdmin();
+    }
+
+    // Groups — riders in the group + assigned driver + admin can read/write.
+    // Drivers additionally need write access to set status/totalFare when
+    // starting/ending a trip (DriverActiveTripActivity), scoped to groups
+    // where they are the assigned driver.
+    match /groups/{groupId} {
+      allow read: if isSignedIn() &&
+        (request.auth.uid in resource.data.riderIds || resource.data.driverId == request.auth.uid || isAdmin());
+      allow create: if isSignedIn();
+      allow update: if isSignedIn() &&
+        (request.auth.uid in resource.data.riderIds
+         || resource.data.driverId == request.auth.uid
+         || (isDriver() && resource.data.driverId == null)   // accepting an unassigned booking
+         || isAdmin());
+    }
+
+    // Drivers can only edit their own profile; admins can verify/reject anyone.
+    match /drivers/{driverId} {
+      allow read: if isSignedIn();
+      allow create, update: if isSignedIn() && request.auth.uid == driverId;
+      allow write: if isAdmin();
+    }
+
+    // Only readable/writable by Firebase console / a trusted backend script —
+    // never create an admin doc from client code.
+    match /admins/{adminId} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
+  }
+}

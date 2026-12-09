@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/ink" android:padding="24dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Confirm everyone's headed there" android:textColor="@color/paper" android:textSize="18sp"
+        android:textStyle="bold" android:layout_marginBottom="14dp" />
+
+    <include layout="@layout/partial_otp_badge" />
+
+    <TextView android:id="@+id/mates_status_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="0 of 3 riders confirmed" android:textColor="@color/muted" android:textSize="13sp"
+        android:layout_marginBottom="14dp" />
+
+    <LinearLayout android:id="@+id/reminder_banner" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="#1AFFB627" android:padding="12dp"
+        android:visibility="gone" android:layout_marginBottom="14dp">
+        <TextView android:id="@+id/reminder_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="@color/paper" android:textSize="12.5sp" android:layout_marginBottom="8dp" />
+        <Button android:id="@+id/btn_send_reminder" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Send reminder" android:backgroundTint="@color/marigold" android:textColor="@color/ink"
+            android:minHeight="0dp" android:paddingTop="8dp" android:paddingBottom="8dp" />
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+
+    <Button android:id="@+id/btn_confirm_mate" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Confirm — I'm headed there too" android:backgroundTint="@color/marigold" android:textColor="@color/ink"
+        android:layout_marginBottom="10dp" />
+
+    <Button android:id="@+id/btn_cancel_mates" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Cancel ride" android:backgroundTint="@android:color/transparent" android:textColor="@color/coral" />
+
+</LinearLayout>

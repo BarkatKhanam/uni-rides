@@ -1,0 +1,162 @@
+[
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_new_ride_post.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_new_ride_post.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_group.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_group.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\drawable_bg_vehicle_option.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\drawable\\bg_vehicle_option.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_gender_pref.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_gender_pref.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_booking.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_booking.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_mates_confirm.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_mates_confirm.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_fragment_driver_profile.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\fragment_driver_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_admin_main.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_admin_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_item_pending_driver.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\item_pending_driver.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_item_trip_history.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\item_trip_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_otp.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_otp.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_partial_otp_badge.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\partial_otp_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\menu_admin_bottom_nav.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\menu\\admin_bottom_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_fragment_driver_jobs.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\fragment_driver_jobs.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\menu_rider_bottom_nav.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\menu\\rider_bottom_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_fragment_history.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\fragment_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_item_driver_trip.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\item_driver_trip.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\menu_driver_bottom_nav.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\menu\\driver_bottom_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_driver_main.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_driver_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_driver_active_trip.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_driver_active_trip.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_admin_login.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_admin_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_waiting_for_driver.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_waiting_for_driver.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_fragment_admin_trips.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\fragment_admin_trips.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_map.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_map.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_fragment_admin_overview.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\fragment_admin_overview.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_rider_main.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_rider_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_driver_login.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_driver_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_item_admin_trip.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\item_admin_trip.xml"
+    },
+    {
+        "merged": "com.tola.campuspool.app-debug-46:/layout_activity_new_ride_post.xml.flat",
+        "source": "com.tola.campuspool.app-main-48:/layout/activity_new_ride_post.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_fragment_driver_history.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\fragment_driver_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_role_select.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_role_select.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_fragment_admin_drivers.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\fragment_admin_drivers.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_matching.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_matching.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_activity_fare_split.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\activity_fare_split.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-debug-46:\\layout_item_booked_group.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\9.0.0\\com.tola.campuspool.app-main-48:\\layout\\item_booked_group.xml"
+    }
+]

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#F5F0E6</color>
+    <color name="ink_2">#E8E2D5</color>
+    <color name="marigold">#C97F00</color>
+    <color name="coral">#D93D3D</color>
+    <color name="mint">#1E9C74</color>
+    <color name="violet">#7A4FCC</color>
+    <color name="paper">#1C1916</color>
+    <color name="muted">#6B6558</color>
+    <color name="on_accent">#F5F0E6</color> <!-- Using ink color for contrast on marigold -->
+</resources>

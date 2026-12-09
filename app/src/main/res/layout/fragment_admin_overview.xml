@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/ink">
+<LinearLayout
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="24dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Admin overview" android:textColor="@color/paper" android:textSize="20sp"
+        android:textStyle="bold" android:layout_marginBottom="20dp" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:background="@color/ink_2" android:padding="14dp" android:layout_marginEnd="8dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pending drivers" android:textColor="@color/muted" android:textSize="11sp" />
+            <TextView android:id="@+id/overview_pending_drivers" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:textColor="@color/marigold" android:textSize="24sp" android:fontFamily="monospace" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:background="@color/ink_2" android:padding="14dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Active groups" android:textColor="@color/muted" android:textSize="11sp" />
+            <TextView android:id="@+id/overview_active_groups" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:textColor="@color/mint" android:textSize="24sp" android:fontFamily="monospace" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/ink_2" android:padding="14dp" android:layout_marginBottom="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Completed trips" android:textColor="@color/muted" android:textSize="11sp" />
+        <TextView android:id="@+id/overview_completed_trips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:textColor="@color/violet" android:textSize="24sp" android:fontFamily="monospace" />
+    </LinearLayout>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Trips this week" android:textColor="@color/muted" android:textSize="11sp" android:layout_marginBottom="8dp" />
+    <com.github.mikephil.charting.charts.BarChart
+        android:id="@+id/overview_trips_chart"
+        android:layout_width="match_parent" android:layout_height="200dp"
+        android:layout_marginBottom="20dp" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Driver verification status" android:textColor="@color/muted" android:textSize="11sp" android:layout_marginBottom="8dp" />
+    <com.github.mikephil.charting.charts.PieChart
+        android:id="@+id/overview_drivers_chart"
+        android:layout_width="match_parent" android:layout_height="220dp" />
+
+</LinearLayout>
+</ScrollView>

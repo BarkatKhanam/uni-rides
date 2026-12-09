@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/ink" android:padding="24dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Driver login" android:textColor="@color/paper" android:textSize="20sp"
+        android:textStyle="bold" android:layout_marginBottom="20dp" />
+
+    <EditText android:id="@+id/driver_name_input" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Your name" android:textColorHint="@color/muted" android:textColor="@color/paper"
+        android:background="@color/ink_2" android:padding="12dp" android:inputType="textPersonName"
+        android:layout_marginBottom="12dp" />
+
+    <EditText android:id="@+id/driver_phone_input" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Phone number" android:textColorHint="@color/muted" android:textColor="@color/paper"
+        android:background="@color/ink_2" android:padding="12dp" android:inputType="phone"
+        android:layout_marginBottom="12dp" />
+
+    <EditText android:id="@+id/driver_auto_number_input" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Auto registration number" android:textColorHint="@color/muted" android:textColor="@color/paper"
+        android:background="@color/ink_2" android:padding="12dp" android:inputType="textCapCharacters"
+        android:layout_marginBottom="16dp" />
+
+    <Button android:id="@+id/btn_driver_send_otp" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Send OTP" android:backgroundTint="@color/marigold" android:textColor="@color/on_accent"
+        android:layout_marginBottom="24dp" />
+
+    <EditText android:id="@+id/driver_otp_input" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="6-digit code" android:textColorHint="@color/muted" android:textColor="@color/paper"
+        android:background="@color/ink_2" android:padding="12dp" android:inputType="number"
+        android:gravity="center" android:layout_marginBottom="12dp" />
+
+    <Button android:id="@+id/btn_driver_verify_otp" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Verify &amp; continue" android:backgroundTint="@color/ink_2" android:textColor="@color/paper" />
+
+</LinearLayout>

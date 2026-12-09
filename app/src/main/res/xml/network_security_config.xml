@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  DEVELOPMENT ONLY. Allows plain HTTP (no TLS) to the emulator's localhost
+  alias and typical private LAN ranges, so LoginActivity/OtpActivity can
+  reach a locally-running otp-backend without HTTPS during testing.
+
+  Before shipping this app anywhere real: delete this file and the
+  android:networkSecurityConfig line in AndroidManifest.xml, and point
+  OTP_BACKEND_BASE_URL at your deployed HTTPS backend. Allowing cleartext
+  traffic in a shipped app is a genuine security hole, not just a lint
+  warning — anyone on the same network could read or tamper with OTP
+  requests in transit.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">10.0.2.2</domain>       <!-- Android emulator's alias for your machine's localhost -->
+        <domain includeSubdomains="false">localhost</domain>
+    </domain-config>
+</network-security-config>

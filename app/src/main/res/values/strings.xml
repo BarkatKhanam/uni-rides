@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Uni-Rides</string>
+    <string name="desc_new_ride_post">New ride post</string>
+</resources>
